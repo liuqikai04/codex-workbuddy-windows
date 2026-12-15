@@ -1,0 +1,17 @@
+# Private runtime material
+config.json
+state/
+workspaces/
+runtime/
+profile/
+test-evidence/
+*.sqlite*
+*.jsonl
+*.log
+*.tmp
+.env*
+*.png
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
